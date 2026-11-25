@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/tax_risk.db
+excel/exports/
+~$*
+.DS_Store
+*.tmp
