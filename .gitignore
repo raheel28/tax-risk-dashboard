@@ -5,3 +5,5 @@ excel/exports/
 ~$*
 .DS_Store
 *.tmp
+*.py[cod]
+.env
